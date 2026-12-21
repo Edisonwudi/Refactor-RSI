@@ -1,0 +1,7 @@
+gepa==0.1.4
+tree-sitter-language-pack==0.9.0
+tree-sitter==0.25.2
+tree-sitter-c-sharp==0.25.0
+tree-sitter-embedded-template==0.25.0
+tree-sitter-yaml==0.7.2
+PyYAML==6.0.1
